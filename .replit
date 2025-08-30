@@ -17,7 +17,10 @@ publicDir = "dist"
 [[ports]]
 localPort = 5173
 externalPort = 80
+<<<<<<< HEAD
 
 [[ports]]
 localPort = 5174
 externalPort = 3000
+=======
+>>>>>>> 8b7deda (Initial commit)

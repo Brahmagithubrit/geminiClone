@@ -22,7 +22,10 @@ lib-cov
 # Coverage directory used by tools like istanbul
 coverage
 *.lcov
+<<<<<<< HEAD
 .env
+=======
+>>>>>>> 8b7deda (Initial commit)
 
 # nyc test coverage
 .nyc_output

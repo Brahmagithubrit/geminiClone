@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import "./App.css";
 import React, { useState, useEffect } from "react";
 import SearchBar from "./components/searchBar";
@@ -15,4 +16,14 @@ export default function App() {
       </div>      
     </>
   );
+=======
+import './App.css'
+
+export default function App() {
+  return (
+    <main>
+      React ⚛️ + Vite ⚡ + Replit
+    </main>
+  )
+>>>>>>> 8b7deda (Initial commit)
 }
